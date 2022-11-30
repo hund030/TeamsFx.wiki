@@ -1,0 +1,1 @@
+# How to configure Tab capability with your Teams app
